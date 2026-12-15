@@ -6,6 +6,9 @@ Aplicación web estática para generar horarios sin topes a partir de archivos E
 
 Abre `index.html` en un navegador moderno y carga uno o más archivos `.xls` o `.xlsx`.
 La aplicación no requiere instalación ni un servidor local.
+Pulsa el botón `?` para ver la guía ilustrada para descargar y cargar la oferta Excel.
+Pulsa una captura para ampliarla y vuelve a pulsarla para reducirla en el mismo lugar.
+Mantén `Paso1.png` a `Paso4.png` junto a `index.html` para que se vean las imágenes.
 
 ### Ejecutar desde VS Code
 
