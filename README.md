@@ -18,3 +18,12 @@ el archivo directamente.
 
 La biblioteca SheetJS se carga desde un CDN, por lo que se necesita conexión a internet
 para procesar y exportar archivos Excel.
+
+La búsqueda revisa hasta 50.000 pasos y cede el hilo del navegador cada 500. Si alcanza ese
+límite, la aplicación avisa que los resultados pueden estar incompletos.
+
+## Sobre el código fuente
+
+`index.html` está minificado para dificultar la lectura casual y reducir su tamaño. Esto no
+protege el código: el navegador permite inspeccionarlo y el repositorio público de GitHub
+también expone el archivo y su historial.
